@@ -1,5 +1,7 @@
 # Open Source Discovery Platform
 
+[![CI](https://github.com/hannahro15/open-source-discovery-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hannahro15/open-source-discovery-platform/actions/workflows/ci.yml)
+
 An open source platform where maintainers list projects that need help, and developers find projects and beginner-friendly issues to contribute to.
 
 > **Status:** early development. First-time contributors welcome.
